@@ -51,6 +51,31 @@ Don't want something? Turn it off. Every tab is optional, even the castaway (rud
 
 <br>
 
+<h2 align="center">Talk to your to-do list</h2>
+
+<p align="center">Type it like you'd say it. Castaway works out the rest.<br>Order doesn't matter. Whatever's left over becomes the name.</p>
+
+```text
+finish slides tomorrow at 10am p1 #School @lab
+gym every mon wed fri 6pm remind 1h
+call mum tonight
+```
+
+| You want | You type |
+|---|---|
+| 📅 **A day** | `today` `tomorrow` `friday` `next friday` `this weekend` `next week` `in 3 days` |
+| 🗓️ **A date** | `5 dec` `15/12` `on the 15th` `end of month` `next month` |
+| ⏰ **A time** | `10am` `6:30pm` `14:00` `at 1315` `at 5` `noon` `midnight` |
+| 🌙 **Roughly when** | `tonight` `tomorrow morning` `friday night` `in 30 mins` `in 2 hours` |
+| ❗ **How important** | `p1` to `p4`, or `!!!` `!!` `!` |
+| 🔁 **Again and again** | `every day` `every weekday` `every mon wed fri` `every 3 days` `every other week` `every year` |
+| 🔔 **A reminder** | `remind 30m` `remind 1h` `remind 2 days` `remind off` |
+| 📂 **A list or a tag** | `#School` `@lab` |
+
+Anything with a time gets a nudge 15 minutes before, unless you say otherwise. Click a task to edit it. Click the circle to finish it. Confetti happens.
+
+<br>
+
 <h2 align="center">Small enough to survive on coconuts</h2>
 
 <p align="center">
