@@ -90,16 +90,17 @@ Anything with a time gets a nudge 15 minutes before, unless you say otherwise. C
 
 1. Download **[Castaway-Setup.exe](https://github.com/abacked/castaway/releases/latest/download/Castaway-Setup.exe)** and open it.
 2. Windows might say it doesn't know this app, because it's made by one person and not a big company. Click **More info**, then **Run anyway**.
-3. Pick your castaway. Move your mouse around. Stay a while.
+3. Pick your castaway and tell it your name. Move your mouse around. Stay a while.
 4. Look up.
 
-It updates itself. To leave the island, uninstall **Castaway** from Windows Settings → Apps. Your notes and settings are kept in case you come back.
+It updates itself, and the installer tidies itself away when it's done. To leave the island, uninstall **Castaway** from Windows Settings → Apps. Your notes and settings are kept in case you come back.
 
 <details>
 <summary><b>What it talks to online</b></summary>
 <br>
 
 - **GitHub**, to look for updates, once a day.
+- **castaway.joshuaarun.com**, once, if you tell your castaway your name. It sends just the name and the Castaway version, so Josh knows who's on the island. Skip it and nothing is sent.
 - **lrclib.net**, for lyrics, when you open the Lyrics tab.
 - **Ultimate Guitar**, when you open the Guitar tab.
 - **Google Calendar**, only if you connect yours.
