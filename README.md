@@ -9,7 +9,8 @@
 
 <p align="center">
   <a href="https://github.com/abacked/castaway/releases/latest/download/Castaway-Setup.exe"><img src="art/download.png" alt="Get Castaway" width="240"></a><br>
-  <sub>Made for Windows 11. One small file. No account.</sub>
+  <sub>Made for Windows 11. One small file. No account.</sub><br>
+  <sub>Not on Windows, or just curious? <a href="https://joshuaarun.com/castaway"><b>Try it in your browser</b></a>, phones too.</sub>
 </p>
 
 <br>
@@ -41,9 +42,16 @@
 | ✅ **To-dos** | Type `homework tomorrow at 5pm p1` and it just gets it. Confetti included. |
 | 📅 **Calendar** | What's next, and a nudge before it starts. |
 | ⏱️ **Timer** | Counts down in the pill. Good for noodles. |
+| 🍅 **Focus** | Four rounds of work and breaks. Your castaway types away at a laptop, then naps under a blanket. |
+| 📝 **Notes** | Headings, lists, checklists, four highlighter colours, search, pins and undo. Three looks to pick from. |
 | 🎛️ **Controls** | Wi-Fi, Bluetooth, mic, dark mode, and a volume for every app. |
-| 📎 **Bits and bobs** | Clipboard history, a shelf for files, notes, downloads, system stats. |
-| 🧩 **Home** | Drag your favourites into widgets. |
+| 🤖 **AI limits** | How much Claude and Codex you've used, as little rings. Copy ChatGPT's "limit resets in" message and it counts down for you. |
+| 🛠️ **Agents** | See which Claude Code and Codex chats are busy and which are done. |
+| 🔊 **Pop-ups** | Volume, brightness and battery show up in the pill, plus a nudge when a download finishes. |
+| 📎 **Bits and bobs** | Clipboard history, a shelf for files, system stats. |
+| 🧩 **Home** | Drag widgets around, make them big or small, and keep the ones you like. |
+
+Settings has five tidy pages: General, Mascot, Home, Tabs and AI limits. If the island ever acts up, **Settings → General → Restart** gives it a fresh start.
 
 Don't want something? Turn it off. Every tab is optional, even the castaway (rude).
 
@@ -104,7 +112,7 @@ It updates itself, and the installer tidies itself away when it's done. To leave
 - **lrclib.net**, for lyrics, when you open the Lyrics tab.
 - **Ultimate Guitar**, when you open the Guitar tab.
 - **Google Calendar**, only if you connect yours.
-- **Claude or Codex**, only if you turn on AI usage.
+- **Claude or Codex**, only if you turn on AI limits.
 
 That's the list.
 </details>
